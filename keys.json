@@ -1,9 +1,9 @@
 {
  "v": 1,
  "app": "clipped",
- "updated": 1797731686.6127532,
+ "updated": 1797731716.630847,
  "keys": {},
  "kicked": [],
  "latest": null,
- "installer": null
+ "installer": "https://github.com/HAsi13423/clipped-beta/releases/download/installer/Clipped-Beta.zip"
 }
