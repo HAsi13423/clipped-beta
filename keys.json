@@ -1,27 +1,27 @@
 {
  "v": 1,
  "app": "clipped",
- "updated": 1797750052.9500902,
+ "updated": 1797750085.5659256,
  "keys": {
   "d1a915fb0d2ded86adbfad81036db3bf1e216178ad1150e2a6853c6477779cf3": {
    "id": "d1a915fb",
    "exp": null,
-   "cfg": "SSH2Dvb711KfSWYxomLBBxP-gsl9urWc7OmGK8SQWS-KOMaomzkOu9lbtW9oQNkKtCdcx5e8hDnGsf4P9jZatyY2zZyUW05en_nAZ4nSkkXg95g9Gr7HBZp-RcqiM8bVoysVgv2f7MIkXL4CzZodq-C97YCHylDdkFdhFS2pEHu4Xf_5RPFP5fBOvamSfA5oq2DSmc6nTHMU6e91fic9Qqu2SryW9P8kMxncTsPVSdmh8r0="
+   "cfg": "c2skGHT8YDAogMKrtyFZD3-Gv5zYSNOCvtTGl-znAGnhPSz4LOh6AsotlhYjoDpxuxL8vm7mzG3_Rv5NgqSA6ynRzFjQfOGYWtWItoejxmxJT225sUaUx0601YxTk3ys2GCWAQ7IgKleBTk58cqMKeNTlvdy30JW4It3JMz6qKY8PbOtwuEcgb_hdDMTDulK-lRvTjMcDq9CjgDfMPTWV1Q69UxYzVKpH2mL3lN_1-OflJU="
   },
   "0dc5dab35b23d950c96256d1a4b19441c389022ede03210df76abb9240fabbd0": {
    "id": "0dc5dab3",
    "exp": null,
-   "cfg": "J4aoxAmCtVC2FgFgNbQQpYY6qK5ywAMTbRE3pLTA8je9t5Ude7gn5oKDii4RUDUl3gH2eJ5YIlQIbfrX5-rKbVGdJ0OoigALlRs8QPUO6WWVpBbOAfoZ04oOLCK6Gi5P2g936yKwaev-tXu6SjXAf1W7O0lZZKHzsbTfO5mNXWBQR_nOyLS7b5b3WLxSEUOfb6_6CHYBsAybK8fIyQ0kwqjY_9NPg6I9IhFVWf3wLAH47gQ="
+   "cfg": "855D7LXz-I9yeSRPEcu4UYdXZb8uqtXK2_7UDvcTpb-Eee--Gp9QUdjXTLwx4zibYJFSk0OG1wct8EfMggVZdRhYU3lY6CPy55vOtvHBSMw5HMMl15A-4MFWyX2MdMWf2wHhqRDOw3rzc_jIjkZpGR-VTxNSTcIXKGAIn1ExC-yVzggGTjHpvTg515jNRHHysvhFOIarSCYVb-KTN1Bpr7NEcuSyOi0vHzMvHu3cJnGX7R8="
   }
  },
  "kicked": [],
  "latest": {
-  "version": "2.10.1",
-  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.10.1/clipforge-update-2.10.1.zip",
-  "sha256": "77cdb72f49041874a3d6f80b02678f14d0b4768796815288b3be8524ced95f45",
-  "notes": "Fixed Failed to fetch when adding the YouTube file: Clipped no longer closes while you're away in Google Cloud getting it, and reads the file straight away so it can't change mid-upload. If Clipped ever does stop, a clear message tells you how to reopen it.",
-  "at": 1797747936.7822726,
-  "size": 3314382
+  "version": "2.11.0",
+  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.11.0/clipforge-update-2.11.0.zip",
+  "sha256": "3f3123d4be55b1ffdfca5911a6ef8077aa708808ac9c5e6a8cd83032355e402c",
+  "notes": "Smoother auto zoom: framing changes are spaced at least 1.7 seconds apart, never stack on top of each other, and key words get a clean punch-in instead of a quick in-and-out bounce. More reliable YouTube downloads: Clipped now passes YouTube's player checks, and if YouTube still refuses a download (403 Forbidden) it automatically tries two other ways before giving up. The first start after this update installs a small extra download for this (about 45 MB).",
+  "at": 1797750085.4881787,
+  "size": 3316214
  },
  "installer": "https://github.com/HAsi13423/clipped-beta/releases/download/installer/Clipped-Beta.zip"
 }
