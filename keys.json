@@ -1,27 +1,27 @@
 {
  "v": 1,
  "app": "clipped",
- "updated": 1797799116.7976167,
+ "updated": 1797799544.5007946,
  "keys": {
   "d1a915fb0d2ded86adbfad81036db3bf1e216178ad1150e2a6853c6477779cf3": {
    "id": "d1a915fb",
    "exp": null,
-   "cfg": "_mjr8zelqhfE5Xu0hxrJsdrTe2GdSuWcUSeIUb0xg9DWEmcR_RXXWBeWhUzvZW1rmD8bal1wITpLQ8Fpfab6KjhiMyzP67zTuHh3XyQZiy3U93ZZh2NMnUVBk__cBolcY0uROghW6ztSXPx119j6-57qRoRhSPYOh_O4CTslYr3cZ1Pxw-hBh6wAFv_SzpSIQ9qMjRlyBePkondu08EazWYdz4r4lb5vGM03gqWkOW8zGuM="
+   "cfg": "H0ghTbTGrKeXVLS9uC935zKqbJxcQHbBfm9tozVnIZ-L9rccK-6Vnpsy7ZSW4_dPdeTuYtvBHxw605skJSO-eDYRHKbVLZXlefKVPzkk4jlZLQOGpmiRzbfZUUCrWAhOM8zE6jjCzyyVhV8S_yfb1d7A9wz12AThj1Gx7o55DeKIEr9j0wyzv44B3a9VYaMMMbtdndJQ4YHTlE-hUO-BQKQS4-uc5cse97yBfrcMXz66xKE="
   },
   "0dc5dab35b23d950c96256d1a4b19441c389022ede03210df76abb9240fabbd0": {
    "id": "0dc5dab3",
    "exp": null,
-   "cfg": "MVQNS2JKebcoghm3J46eu5CI9qiylLB0j28Lb-JG4yzBkKLwa4GsqumFJlP8mEOu2U9tCYZtznauTNQ8D3vvcpMuxBqKNOYqQEDSpwouCC16Q0e8kUjHQrY6WturTmUvFRrAwM3CsWINqMItTcYL4NkZk0H67X8LqG5ZoKQX9lTTishsKulRnykX1I1T8iaywtfdZngK__Jf77XSSzbmFgQFMuKMZuYwVWA8o6aB2l0nhfI="
+   "cfg": "SDw7p_YoDd52Eo_jhSPGGVAxFFOVwkUJrmyQktRMQHBWaEHOVAgVY4x0M4STWhfqOw0Jqa6pfYYw3sR4YEB8EQii5jercMPbPRNsEoG6VD4ePewAnKTrrjQ-RYnCDSI2-4W5EhuOGMp0U44FqklZ7dG-QAW-5MMn1ZTjpp9mJYZkDr5O4WlASj_3doLeScMAPV75VIHc_owYY1bd6GQQqCPxHHYWkUCULfpcSqetZDuWAcU="
   }
  },
  "kicked": [],
  "latest": {
-  "version": "2.12.0",
-  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.12.0/clipforge-update-2.12.0.zip",
-  "sha256": "f620d0f10a3bc25a1e904b2518cdebdda2313d1bc7e9a297f8de16abfc5e6159",
-  "notes": "Connect TikTok and Instagram in Settings (one-time setup with your own free developer app, like YouTube). Then Post everywhere sends a clip to your TikTok drafts (tap Post in the TikTok app) or posts it on Instagram as a Reel, straight from your PC, with any number of accounts.",
-  "at": 1797759176.8060744,
-  "size": 3333280
+  "version": "2.12.1",
+  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.12.1/clipforge-update-2.12.1.zip",
+  "sha256": "d109fe9a72337848ebf5a20177ceaf9c1fc3a4cef4aeae903163685ec0a5ff6b",
+  "notes": "Fixed clips failing to render on some testers' PCs: Clipped now uses the stable FFmpeg release (copies that got the nightly build switch to it automatically), and if a render ever fails, the error report says exactly why.",
+  "at": 1797799544.4049482,
+  "size": 3334949
  },
  "installer": "https://github.com/HAsi13423/clipped-beta/releases/download/installer/Clipped-Beta.zip"
 }
