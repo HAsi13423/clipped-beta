@@ -1,20 +1,27 @@
 {
  "v": 1,
  "app": "clipped",
- "updated": 1797734507.2845805,
+ "updated": 1797734583.0272515,
  "keys": {
   "d1a915fb0d2ded86adbfad81036db3bf1e216178ad1150e2a6853c6477779cf3": {
    "id": "d1a915fb",
    "exp": null,
-   "cfg": "tfvNyc0rQVOYiw4LocI8Uk1RFoQ49IE7jYRO04kLLGrkE3LqqbDoUunc5gGsgem_Jmt7kbVnBen3OH26qgXvRAW0oIQfpJZk7YOand1v-AHtMq8bO1WiN8L9LRZ3tzPewhZq96oEjdhq-hYFESPz1yyUm5COyykgcAHCtENaDIOvzvcDMcepsKTXuzQybmWOD4wZGu3ZtRGMFoPIAPtg_JPTbyuva7gBJ-wz4Ub_Nf3gO3U="
+   "cfg": "2kwheAFtUEKaURkVAhEmXtMx5A7GEzVZLc-micam6m_TFWlmBQIfCJnvWXaJGEaT7xfvKsP2um_1zt_8uw6IAnarohIcrFkinPulW17CjRwiDA3RGwg6gr5_2LURamFidpnRHcgEWx39fAGySKdAlUvfOzGmBC5YV0aqK02bB9PD9DDd80BVibyUY11ZZ5OJK4WoOUlZT010_VclTqRfuzIoF3PgO9yftSgrM1CH919AQKc="
   },
   "0dc5dab35b23d950c96256d1a4b19441c389022ede03210df76abb9240fabbd0": {
    "id": "0dc5dab3",
    "exp": null,
-   "cfg": "NbNJeI32a2VaWUghHW6sQqKx0A8WIZE6VRDzN4GeEAzPjiUDQiHobUamIXwa9AaTO8Ve0L1y6JTe9pp7NnWtzUw4fOrG_OF7EemYaPQuwZWxkCrPgEXAyseBIN0kq5VoXHWo-KXptqk9778x3B6hKcHY783VYpbpFheex7Pe4RUgU3mfylWV_LUo14-NsLjNPCGofk-_NLTmgN4vT42KNehf9sbtbjZ_o7t_WTdGE8jJT8M="
+   "cfg": "jhbEcb7z56joSRhNAW3H3vlO5fiL3YiAz0xWSEBimO8XGfA-S3rNtYbUrkxdRUE0dq8mzyUrdtcKKBh2B6g9geR4vYfsdj1sQL6kg-b5jy7mKobGj7hN3WXPaKaH30pr9O3N8D2WUEgVajSDsBoPomlvbCOOdlKT_hjIJY7GmHHTIM5097SvKfXM1oFYANkDCdLnrCwMkFNwl6_se23HKa9dsJA3ZBrxNB2p5Oc_UHR12KM="
   }
  },
  "kicked": [],
- "latest": null,
+ "latest": {
+  "version": "2.8.0",
+  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.8.0/clipforge-update-2.8.0.zip",
+  "sha256": "be3271488844a3aa87dbc01ef2f2fd7b7f323773dc3dcbed14bf96aa24eabe3c",
+  "notes": "Crash reports: when a tester's Clipped can't start, fails a job or hits an error, the details go to your private Discord automatically, and the Owner tab shows an Errors column and the latest reports. The installer now asks for the beta key, checks that Clipped can start before finishing, and reports a failed install. New free option: Local AI on this PC, which picks clips, titles and hooks with an AI model running on the PC itself (Settings, AI clip picking). The starting screen now says right away when Clipped couldn't start.",
+  "at": 1797734582.9550915,
+  "size": 3297604
+ },
  "installer": "https://github.com/HAsi13423/clipped-beta/releases/download/installer/Clipped-Beta.zip"
 }
