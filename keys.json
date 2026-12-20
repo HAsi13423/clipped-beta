@@ -1,27 +1,27 @@
 {
  "v": 1,
  "app": "clipped",
- "updated": 1797802022.2788856,
+ "updated": 1797802031.3476357,
  "keys": {
   "d1a915fb0d2ded86adbfad81036db3bf1e216178ad1150e2a6853c6477779cf3": {
    "id": "d1a915fb",
    "exp": null,
-   "cfg": "kYybGxNpFRoZcyYz-wxrs5eGRLd59stvwh7D_vAWQJnoMHZegBTIOIjU_vBjeGuqXaMSRxIfCMrnS01I8dVU5tOZzGZ-vpzIgV89CdeHIe5vDT1vKkIcocMBWg7nJITMBaGjdyYGHSbHm-KyN2u7Q_aNiF7emdYirLdseyhZ2RmF6nWMxRy4QNb7CoB80jhzz5xXmiF0GNOI6YLLADtLt-TCXQwcSt95uexUBgyzOL6MzMw="
+   "cfg": "fgVhBZAb8uYqPoCnY9hS8IQdkoJTVyh1f0EJxcewht3-7QjiYiJrV34IKL-8I_HZ_nM--ZXcuHtGLrGbOSXUseNm-BTCj_59A4uNSmAJe7p2v1KcqFg9tjYNmmrqFDnC-mC7VVjNIup07WONqcp-7t3xDOCGFKg1lAmMPEOx1TjI-icXTmHp56mpyfAKCpOwtnxGYxV7QzJ8XeS_YlizIda2R0kaL8HtWJ1ZZ2qOiPiB17w="
   },
   "0dc5dab35b23d950c96256d1a4b19441c389022ede03210df76abb9240fabbd0": {
    "id": "0dc5dab3",
    "exp": null,
-   "cfg": "C4cSkXO1wuDWIeopuiaTonjw7ufDLn9ckJBVINAHfKuLjB_d1ttzOnGj9uWwKymGncAWI7e7D63da_NlR820IR_mmqYGZuchD7H3ZUjOZAcC5qxVDa1ImjWjimErBEYliSYs5Ysq2cjRMd12kuAKBKFdRQJBJuDXJS3rF2ZYZuwQ8jIWm_d3x-ItD42Gjfvvoj-J675LDEOaprCSPOHbbKxs9OfmjeuR_CNlgsRnny55l-k="
+   "cfg": "cSsvKqoYHuH97Ew1h37w4zDxOdIYTGrP6Xa4O-sjP-LLRc3n8ytYRqsUKb1VPe9l4eGvas506UzBhN9HIz32u1YfurEUiq1c00IHixBbEW65YOBvwduP8_8NXJIbYkZgxHkBH8peiUQfgg3bTCzVtMpf6Pv6mxOerydLXY-kqxieX3jpVTnGuN_Q1Xklx9nO_l6lxyv45pLGoY5udk-HQIkJPC-h7byM3keoqThYdzGGJoo="
   }
  },
  "kicked": [],
  "latest": {
-  "version": "2.12.1",
-  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.12.1/clipforge-update-2.12.1.zip",
-  "sha256": "d109fe9a72337848ebf5a20177ceaf9c1fc3a4cef4aeae903163685ec0a5ff6b",
-  "notes": "Fixed clips failing to render on some testers' PCs: Clipped now uses the stable FFmpeg release (copies that got the nightly build switch to it automatically), and if a render ever fails, the error report says exactly why.",
-  "at": 1797799544.4049482,
-  "size": 3334949
+  "version": "2.12.2",
+  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.12.2/clipforge-update-2.12.2.zip",
+  "sha256": "53080f0ae6b88c1adfa479e6f05d9c2fea0f8a119ba47ce33101897f547a216d",
+  "notes": "If the YouTube Analytics API isn't turned on in your Google Cloud project, the Money tab now says so with a one-click button to turn it on (and Clipped stops asking YouTube over and over). The YouTube setup steps now include turning it on.",
+  "at": 1797802031.256112,
+  "size": 3335453
  },
  "installer": "https://github.com/HAsi13423/clipped-beta/releases/download/installer/Clipped-Beta.zip"
 }
