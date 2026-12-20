@@ -1,27 +1,27 @@
 {
  "v": 1,
  "app": "clipped",
- "updated": 1797747761.767509,
+ "updated": 1797747936.856671,
  "keys": {
   "d1a915fb0d2ded86adbfad81036db3bf1e216178ad1150e2a6853c6477779cf3": {
    "id": "d1a915fb",
    "exp": null,
-   "cfg": "rrfe8IeDamh8zQ-AHvObPwn9jLAfT6Bgq8Nb-TGcFd5jtDnsv_V5JuswSsp5MYQ5OtOw0FP_FxOgZx3M9W_s0C5mQOdVALP80cTn1GUIztXdeEIN5QfS1lhucWCZPMXSLfe_W5bvrmcXpoMZ2PAtoAa9h_zdY6zwrsZ6tjtXjXGJ_tm3_WWS5u_R0W-vGcJ5-o8Rl9Gg7rmAMNTO0UXRvFKxBM67D9_zWylHfh9mRzP01II="
+   "cfg": "p8RRjDGN2lNQbRj7_UQ14O_nPC-J4O4mlVjK03egXXo_XaoKBxfiB4WJaP1gr884MzhQS2NG71TshVg96BDqU9_ksH4nwWWU0YHBY_JThtvZih_sVqOfxlpOvC16vtPR_iAQZ76lTphEVNW1JCzzZ10IJtwe1vy5q3SgatcL3aeSf20PG7wwcZIzIGmVX44j73iLUBI_dLkubzSgP3Brq6jgnZjnCNok1EfYi049h2i8Dko="
   },
   "0dc5dab35b23d950c96256d1a4b19441c389022ede03210df76abb9240fabbd0": {
    "id": "0dc5dab3",
    "exp": null,
-   "cfg": "Sb7bQ9UxbVVDPrO7SBgWtISWxPaohKBQPZ7RxjuW_QAkfniffmqzSoDn-8mix7WjNLpKObsDF44gIqVbowvdUgzfUzG5BDHpRE_AZv4tsmFwGX5hOyAyLJEdeYzUhOgxZ9wrglr1irBqxvkuGamJ_H108UYcMjcndQ-LqwlWn8JYAR7yvB9ZZYEOFumNPGwwYrvgEIgYmDGlm2T2sjDPqH2Dbr_AINFGc4LRUKCdvr11hQE="
+   "cfg": "hnpRjqNYPfYR4Xa8GoVyaferKuFk1Pk41FVUJALuAS7VP26YqG0N29fRGMWPka6XuaXZII9VO33QG9nVDXCFaX4lE8WZ7P06rY9yX0cuMriMI1xko_Y06-mhi51tGWKh7s3VG8iGYkAO_4fQpv79UQXtl04vReyX4CCz1Mhp0EM5gAfhDXwoqaPTA_TyRBFwteWIVSRAG36VtWSnTZq-BG4zZLx8EHZeUayMt7Zp5Nte2a8="
   }
  },
  "kicked": [],
  "latest": {
-  "version": "2.10.0",
-  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.10.0/clipforge-update-2.10.0.zip",
-  "sha256": "f7c6626a70e35ef60ca61bc5b56f1976904d43a650ba07c7a5031d8e2564f93f",
-  "notes": "A short welcome tour shows new testers around Clipped the first time they open it. You can replay it any time from Settings, Help. After each update, a What's new card lists what changed.",
-  "at": 1797737907.8878684,
-  "size": 3313351
+  "version": "2.10.1",
+  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.10.1/clipforge-update-2.10.1.zip",
+  "sha256": "77cdb72f49041874a3d6f80b02678f14d0b4768796815288b3be8524ced95f45",
+  "notes": "Fixed Failed to fetch when adding the YouTube file: Clipped no longer closes while you're away in Google Cloud getting it, and reads the file straight away so it can't change mid-upload. If Clipped ever does stop, a clear message tells you how to reopen it.",
+  "at": 1797747936.7822726,
+  "size": 3314382
  },
  "installer": "https://github.com/HAsi13423/clipped-beta/releases/download/installer/Clipped-Beta.zip"
 }
