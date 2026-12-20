@@ -1,27 +1,27 @@
 {
  "v": 1,
  "app": "clipped",
- "updated": 1797758454.9809217,
+ "updated": 1797759176.9002733,
  "keys": {
   "d1a915fb0d2ded86adbfad81036db3bf1e216178ad1150e2a6853c6477779cf3": {
    "id": "d1a915fb",
    "exp": null,
-   "cfg": "b1WHY2lZtocXd8DKhydH7kwpGCADA4VdhUjUZ4obYdKR_IQ8c6BfYdxT1TAkRUok4PdspMcN1xh5GxRB7FlWtswXs6qgEt02HxIw4TYgFkF9EcHDh4rKj91g-v2Ow5cW4yIYrIvICusWTvSKhCDBfMavskyXAeCtCG0ToNpuwhUet5UNYT7WbunQU1y_xsevRgW3VMOqIuhql1jLJJe30_-m22wTBi4VnUe-ygKumoC54bI="
+   "cfg": "RIbqtZXc2VUaxHO02n91bJP3mYEY6lMIzevpXPNunV8uHD2I1xZU-FSomU5xHvw2BoExs2iMwidWCTV1LJCoZT02uXS7n7W0nb1ictLGRI8eDlG6324eAWV9eo8Pps-cY1STmHZTjvsJK_YWlkUhoZCQwst4WgWg1a82YrVOXzGHLFPCDHdMY8RgXHdCGuo-y53T-BptErpzCF44zMEQOAa6vFvGpZw6EZtfTdbuqWb3_7A="
   },
   "0dc5dab35b23d950c96256d1a4b19441c389022ede03210df76abb9240fabbd0": {
    "id": "0dc5dab3",
    "exp": null,
-   "cfg": "2-PSgh8fsjocFzovvESalJ3kjanzfvkUN1tUgncI6Pju9faSRpfEiXWDg5leYiMnu7JluO-Ll29NF5yQ26zfpDC9BKVHnPcQ-T5hGskWa_7Kv_4ZjBIb8V4dwrld9ihNjSprfemTNlGb6wFueMFkZef1ScrjcqcLcjgJE7n7DF7_tbFwAVvgk1CKRCBCCAdFH2LJv4T323ikhzmdiQCMV1JvYRP1omHvAeHNGQyC1-5VK30="
+   "cfg": "61dbvl27wjgNOsxWdLbwnoUBzu1Y7LwwV_Zzbb9S6i1jRK04xE0ssqyZWmg3WcQvVknPYOWOETH8M8B3qLsO1tSC4WsQPpjQXI9qHoYntNwBoF3DWXnuV5B_rti2o_IEtrCkKueyCrEX0qlz9VP2-3IstrDFqPaxit053LQzllYBSvCnuUBXIzeyNUofoA-lcuromCGpiGybrq3d1YMd1KEY6jN5XsgLKykGD1-wTS73xk0="
   }
  },
  "kicked": [],
  "latest": {
-  "version": "2.11.0",
-  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.11.0/clipforge-update-2.11.0.zip",
-  "sha256": "3f3123d4be55b1ffdfca5911a6ef8077aa708808ac9c5e6a8cd83032355e402c",
-  "notes": "Smoother auto zoom: framing changes are spaced at least 1.7 seconds apart, never stack on top of each other, and key words get a clean punch-in instead of a quick in-and-out bounce. More reliable YouTube downloads: Clipped now passes YouTube's player checks, and if YouTube still refuses a download (403 Forbidden) it automatically tries two other ways before giving up. The first start after this update installs a small extra download for this (about 45 MB).",
-  "at": 1797750085.4881787,
-  "size": 3316214
+  "version": "2.12.0",
+  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.12.0/clipforge-update-2.12.0.zip",
+  "sha256": "f620d0f10a3bc25a1e904b2518cdebdda2313d1bc7e9a297f8de16abfc5e6159",
+  "notes": "Connect TikTok and Instagram in Settings (one-time setup with your own free developer app, like YouTube). Then Post everywhere sends a clip to your TikTok drafts (tap Post in the TikTok app) or posts it on Instagram as a Reel, straight from your PC, with any number of accounts.",
+  "at": 1797759176.8060744,
+  "size": 3333280
  },
  "installer": "https://github.com/HAsi13423/clipped-beta/releases/download/installer/Clipped-Beta.zip"
 }
