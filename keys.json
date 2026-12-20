@@ -1,27 +1,27 @@
 {
  "v": 1,
  "app": "clipped",
- "updated": 1797810359.8846688,
+ "updated": 1797810396.80392,
  "keys": {
   "d1a915fb0d2ded86adbfad81036db3bf1e216178ad1150e2a6853c6477779cf3": {
    "id": "d1a915fb",
    "exp": null,
-   "cfg": "pHT-MIBUs73IJ_uBaZ-h44QHiN_XO7UuXjXZ_sbmfa-cQVfDMSvynmswleGAetQhMwP23L6G_YO4wn4t-9inyMqcAeD4Sx6RsNJ-fLVnCwksdjZCE4rgJjKdGzDmJ98sESvmkJqyGK80lBOtP5vZCXUjbpTb_WpTbZH_2Lm8VzlArdxXz1HNMkIdAlnLsc9iEmeqt_ZXF0TqM7gs8P3daBsd7N94Lzl8HQtPC2JDys_pldU="
+   "cfg": "S_AZjJqiXYuWQ_ZZVhq-9gS4aCw2VT8ces7SzcsVF9IWfP2hO_FQFrcYCfzGJns9AAzN1arI3zBtgcx8DyH_7Xu6j9zCxkRmV8fnz45dJBV2rn0miDI50CqDQnvMKFI7I2VAc4ehUfllLQwawNYJZiVI7tRXeFKpAQopFYa2pFLLxLWH09RFlNPbWpcwdmnWchgmRh2xZv9_FQx72a92P5NQ0pg-7aan4Frynnqq23s7GKA="
   },
   "0dc5dab35b23d950c96256d1a4b19441c389022ede03210df76abb9240fabbd0": {
    "id": "0dc5dab3",
    "exp": null,
-   "cfg": "eb7k1ct9vX9FHJTgphsWBAPajJakhavAGSIamuTwBxX6wgpWhigWSQ8NAiGK6PJC9jhQuK9nIusglxMDypfuyJTqbymgBr20JgXKFfvc4g_V-QtQzFVD6yV1qzErJ7Y62nIETsts_lLOF_t2Dju04Fx-Cpb8aDzHMvZfsUrUvlRQWdCiLYaDp4V_iT_-6vrI8iUYfrGKmNmToPAUXC2OsoEkqB_T-dO2ew1PcepqK_b5_DQ="
+   "cfg": "G4usjw_NGXL17LO_MGn0GEhwoIvHbPUmVbQ6tMaAzx2eUuP-zm5jc4iKrVe0xAglEo2PwO0PCf40lt9IKzLmqYl9w_T-adlG_4XWn7o-gsHjJahCdGo8B0LfuCQYnaykQs8-TZXknEh30GSMEmx6DhkOV4gT7gbIApHD1CCzExSoILlNWDdTOQbi-hB9Bcvw4bM0fvkr6hpEa3r06hxcGb8dQaaiLYxwd5pv669A6cLyH6c="
   }
  },
  "kicked": [],
  "latest": {
-  "version": "2.12.2",
-  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.12.2/clipforge-update-2.12.2.zip",
-  "sha256": "53080f0ae6b88c1adfa479e6f05d9c2fea0f8a119ba47ce33101897f547a216d",
-  "notes": "If the YouTube Analytics API isn't turned on in your Google Cloud project, the Money tab now says so with a one-click button to turn it on (and Clipped stops asking YouTube over and over). The YouTube setup steps now include turning it on.",
-  "at": 1797802031.256112,
-  "size": 3335453
+  "version": "2.12.3",
+  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.12.3/clipforge-update-2.12.3.zip",
+  "sha256": "0c4551bfc1efdf2244f1f3a2c4303a2fd5702a8bd4b2113718372df366e1b5a3",
+  "notes": "Fix for YouTube's 'Sign in to confirm you're not a bot' message when pasting a link: Clipped now tries other ways first, explains what's going on, and a new Settings card (YouTube downloads) lets you add a cookies file so downloads work like a signed-in browser.",
+  "at": 1797810396.733002,
+  "size": 3338454
  },
  "installer": "https://github.com/HAsi13423/clipped-beta/releases/download/installer/Clipped-Beta.zip"
 }
