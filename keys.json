@@ -1,27 +1,27 @@
 {
  "v": 1,
  "app": "clipped",
- "updated": 1797851741.2821424,
+ "updated": 1797879145.2186348,
  "keys": {
   "d1a915fb0d2ded86adbfad81036db3bf1e216178ad1150e2a6853c6477779cf3": {
    "id": "d1a915fb",
    "exp": null,
-   "cfg": "q_3R3Te8qsn4ziae24f8WMvsvtu5KQe4uAX6Gd25SGVqsCCotrty5RQ9MUjRlVIM2K4jvlhdnFT97g50YEouURZ3RgQvftCXsMQPi5FXc7E5MlxaXpLTYZuBkdsWJo1XYtK_OzJBKz1ArjzjqfQAVYHwbAG-D9OnHKs7sSHqhSZH6BKVXuY0HmR4etiWwDfZ9XwBMGtlZxwWkubTXeCu_9_IYNoyYs0wlMWYMLDkdn__3Yc="
+   "cfg": "aDBaygR5O7VD1Qs68PN5JmSjcPIck868iX7A_gsT7rFy5mteTJp8gfu1AomCKCETuP3whw--fsBVbShnOkteeYOAAUVD2clphXeSONwhzX0n2FPa-Z62EIAUlgF_kXpRKEKICPl-OZwPo2-bwHFAeNeg21uLvDOWS67P3ykX67uVDjSjS0Ed9_A4nqmNBPk-94CAHJrh_9pj86yrtVbwm5-ZDllLeTdhuN6446oTDV5hjCk="
   },
   "0dc5dab35b23d950c96256d1a4b19441c389022ede03210df76abb9240fabbd0": {
    "id": "0dc5dab3",
    "exp": null,
-   "cfg": "VMnrV33A10HYq-pmcGors9agfS3lgZXc4zWvQseL_rL3sWz0tNWYyTJs9LpfZlz7KPLe67w9n2-Z_fHSeSwrBlXB3n2bwJnKK1p9I-OYEJgYL_hljbZldrKQ4LoQKHVyU7MVSlFmENwxDOYmd4wkEe5rBipDEzdvUgDcmcUZOIbv2vaq5rW_GmstD_oZABN8RM-kmJtkhDjN8fMFvCZUr2ZruKjWj5Y87MPbIMACF11d6Vs="
+   "cfg": "5Br1UnYgSpL4PRacD9ZE515KoZZFzKLVfaQPzNXBm_dsCzHp2ShnXFnIGG8hEbwXfOjfP8_DAEKmzahuKuU3bL4bF19s5Ula0F1BukT7CeNP49J_nNvYGZ5HoXveg7WT6KuREGZmSntKqECP2HE8efZQepTWUE8laBs-Bqt2nxRdCnLocY4KA0JLBR5lOw9n5pc4r2gOTxQwijFZQy_opLf2-A3PDbTjDAuFTWxYepcnHqE="
   }
  },
  "kicked": [],
  "latest": {
-  "version": "2.12.3",
-  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.12.3/clipforge-update-2.12.3.zip",
-  "sha256": "0c4551bfc1efdf2244f1f3a2c4303a2fd5702a8bd4b2113718372df366e1b5a3",
-  "notes": "Fix for YouTube's 'Sign in to confirm you're not a bot' message when pasting a link: Clipped now tries other ways first, explains what's going on, and a new Settings card (YouTube downloads) lets you add a cookies file so downloads work like a signed-in browser.",
-  "at": 1797810396.733002,
-  "size": 3338454
+  "version": "2.13.0",
+  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.13.0/clipforge-update-2.13.0.zip",
+  "sha256": "bda8040ce80820276cad89e1ecff0c6ebd680f2a5c6cb21b60c31a06bd248e4f",
+  "notes": "Follow speaker rebuilt: Clipped now listens for who is talking (it tells the voices apart) and matches each voice to the face whose mouth moves with it, plus who everyone else is looking at. The frame cuts to the new speaker right as they start talking instead of a second late, and it reacts straight away when the video itself cuts to another camera. Zoom changes now land on those speaker cuts like a multi-cam edit. The voice model (about 28 MB) downloads once in the background the first time Clipped starts; until it's there, Follow speaker uses pauses in the audio instead.",
+  "at": 1797879145.15833,
+  "size": 3346108
  },
  "installer": "https://github.com/HAsi13423/clipped-beta/releases/download/installer/Clipped-Beta.zip"
 }
