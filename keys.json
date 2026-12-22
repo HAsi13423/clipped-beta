@@ -1,27 +1,27 @@
 {
  "v": 1,
  "app": "clipped",
- "updated": 1797904616.5274222,
+ "updated": 1797904758.0232239,
  "keys": {
   "d1a915fb0d2ded86adbfad81036db3bf1e216178ad1150e2a6853c6477779cf3": {
    "id": "d1a915fb",
    "exp": null,
-   "cfg": "6ZIwzUtQQuNIshj84tmRBakL1QBHPPIV4AqH-ydqt9fURj3EY8dOT3ljk-cjvXrM6kwVbKrpEwD_OBWXbhr2bib4l60VQtK25OQdK3dj7Ipkue38bTHGW-Wo7HZvHwcrLZtmrPOqMlURJN3_R9ImGPtqC2XL-zEMH-Dbo8l1xRRu-QH-4Js7IaY_l8xf080jQECAykAEdPxrsc2Q1oGePlNV1XqETQBuUXOmtUatLzbLNWk="
+   "cfg": "nj0NXoVlLl4c5ewpYVm5ijDKRtbMMHsFH0dBboPTDBju51uRitmtqZxEyJD_P8KMr7q1FW2ps9hMDRx8jfVEhO5AgplK8RJ4cTNkqXvEQZ0uW1U1AMsFE441_cTcVzKG9Q7hInL8szdQ_P6gOy7fIxhOGsgR46JB7n_IPIomhZoHVUCV_rL7smkbHtgG20KOYzj0JVmtD8sd1N56YxK4K-YeMGAunTFGcY8s5JAY_8Xmzjk="
   },
   "0dc5dab35b23d950c96256d1a4b19441c389022ede03210df76abb9240fabbd0": {
    "id": "0dc5dab3",
    "exp": null,
-   "cfg": "gcsnYd4awN3Vaw6qpolJ-XHsZ3a__rPgkzZO9VUJRGEGGR1R9v883HW3B0RfBwkkYyIMtCWwr02RyYyFwXlWQjCCWXaFNSQpE136xTuHl_FT-7D18bvCXl24m7KXGFqxlIiWWNrB-erArX92D1W20dSX5FhnrteaEL6ehAMtfUQBy0TLU5ZZW544-e_rRUKwVlClEzk4xmjDrEV2BlfymD3KNSKuDM3jNGGL1he90Onj1r8="
+   "cfg": "y28T2DTr1aedltS1TZ1deueSJeGb6z1acSXJwALiLXah2yk38rEPmLlG5Kt-F1Gumwo5X0m-XXAdYglZ7MeifzLpkZ4CmL6IOaVp0D00AhameIGxKDm7_b7_zIFOdcqpON1oP9JxMTMdJHANo8vSUO3BFfCErA_RzK-iie9gtvTnhdGOEFH_-VYBbSwJ0QpNylBY0pjZ4okEsaDIEH26fU02Ya6AnmKv4RC5NSYBw1Oxrkg="
   }
  },
  "kicked": [],
  "latest": {
-  "version": "2.13.0",
-  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.13.0/clipforge-update-2.13.0.zip",
-  "sha256": "bda8040ce80820276cad89e1ecff0c6ebd680f2a5c6cb21b60c31a06bd248e4f",
-  "notes": "Follow speaker rebuilt: Clipped now listens for who is talking (it tells the voices apart) and matches each voice to the face whose mouth moves with it, plus who everyone else is looking at. The frame cuts to the new speaker right as they start talking instead of a second late, and it reacts straight away when the video itself cuts to another camera. Zoom changes now land on those speaker cuts like a multi-cam edit. The voice model (about 28 MB) downloads once in the background the first time Clipped starts; until it's there, Follow speaker uses pauses in the audio instead.",
-  "at": 1797879145.15833,
-  "size": 3346108
+  "version": "2.14.0",
+  "url": "https://github.com/HAsi13423/clipped-beta/releases/download/v2.14.0/clipforge-update-2.14.0.zip",
+  "sha256": "c9706c0f2f5270e36d4a0b546f5929664f824857f383d3e5992f382c557b2099",
+  "notes": "Three things to get your Shorts more reach. 1) Add your take: on any clip, the AI writes three short takes in your voice (a hook before the clip and your opinion after it). You read one off a teleprompter and Clipped adds both and re-renders. About 30 seconds per clip. Find it on each clip card (\ud83c\udf99 Add your take) and in the editor's Make it yours tab. 2) Originality check: before a clip goes out, Clipped shows how much of it is you. Clips that are just someone else's video get a warning, or are held back if you choose that in Settings \u2192 Posting rules. Automatic posting skips them. 3) Pacing: at most 2 posts per channel a day, at least 4 hours apart, and two clips from the same video at least 12 hours apart. If it's too soon, Clipped tells you the next good time to schedule it for (in YouTube Studio or the upload dialog). Change these in Settings \u2192 Posting rules.",
+  "at": 1797904757.9539526,
+  "size": 3361393
  },
  "installer": "https://github.com/HAsi13423/clipped-beta/releases/download/installer/Clipped-Beta.zip"
 }
